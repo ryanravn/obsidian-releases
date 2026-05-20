@@ -28131,5 +28131,12 @@
     "author": "Geo",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Focus the first empty checkbox when opening daily notes.",
     "repo": "geokhv/obsidian-daily-checkbox-focus"
+  },
+  {
+    "id": "seafile-continued",
+    "name": "Seafile Continued",
+    "author": "ryanravn",
+    "description": "Sync notes across devices using Seafile. Continuation of conql/obsidian-seafile with encrypted repository support (enc_version 2 and 4) and a manual sync button/command.",
+    "repo": "ryanravn/obsidian-seafile-continued"
   }
 ]
